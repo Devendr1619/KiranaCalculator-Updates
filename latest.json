@@ -1,0 +1,8 @@
+{
+    "versionCode":  20000,
+    "versionName":  "2.0.0",
+    "apkUrl":  "https://github.com/Devendr1619/KiranaCalculator-Updates/releases/latest/download/KiranaCalculator.apk",
+    "sha256":  "8d4bd93dd1c2530aac3925490c8012176a606a16a526b41bb71430fd3e43ee61",
+    "minSupportedVersionCode":  20000,
+    "releaseNotes":  "First public release"
+}
