@@ -1,8 +1,8 @@
 {
-    "versionCode":  20000,
-    "versionName":  "2.0.0",
+    "versionCode":  20001,
+    "versionName":  "2.0.1",
     "apkUrl":  "https://github.com/Devendr1619/KiranaCalculator-Updates/releases/latest/download/KiranaCalculator.apk",
-    "sha256":  "8d4bd93dd1c2530aac3925490c8012176a606a16a526b41bb71430fd3e43ee61",
+    "sha256":  "42a5da329db836e7b778bfca786eab3e9bf82cc309919c5ec118041ffc18dd46",
     "minSupportedVersionCode":  20000,
-    "releaseNotes":  "First public release"
+    "releaseNotes":  "Fixed member Editor/Viewer role sync and missing member row in Google Sheet"
 }
